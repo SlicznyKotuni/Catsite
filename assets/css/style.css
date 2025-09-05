@@ -1,0 +1,56 @@
+/*
+.grid-cats .cat-card { grid-column: span 12; display: grid; grid-template-columns: 140px 1fr; gap: 1rem; align-items: center; }
+@media (min-width: 680px) { .grid-cats .cat-card { grid-column: span 6; } }
+@media (min-width: 960px) { .grid-cats .cat-card { grid-column: span 4; grid-template-columns: 1fr; } }
+
+
+/* Obrazki kotów z efektem hover */
+.cat-thumb {
+width: 100%; height: 180px; object-fit: cover;
+border-radius: calc(var(--radius-xl) - 6px);
+box-shadow: var(--shadow);
+transform: translateZ(0);
+transition: transform .35s ease, filter .35s ease;
+}
+.cat-card:hover .cat-thumb { transform: scale(1.03); filter: saturate(1.05); }
+
+
+.cat-body { display: flex; flex-direction: column; gap: 0.4rem; }
+.cat-title { font-size: 1.2rem; margin: 0; color: var(--cocoa-700); }
+.cat-excerpt { color: var(--muted); font-size: 0.98rem; }
+
+
+.btn {
+display: inline-block; border: 1px solid rgba(107,79,59,0.18);
+padding: 0.55rem 0.9rem; border-radius: 999px; text-decoration: none; color: var(--cocoa-700);
+background: linear-gradient(180deg, var(--biscuit-50), var(--biscuit-100));
+box-shadow: var(--shadow);
+transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); border-color: rgba(107,79,59,0.28); }
+
+.cat-video {
+width: 100%;
+max-height: 460px;
+border-radius: calc(var(--radius-xl) - 6px);
+box-shadow: var(--shadow);
+margin-top: 1rem;
+}
+.video-label { margin: 0 0 0.4rem; color: var(--muted); }
+
+/* Post */
+.post-hero { margin: 0; }
+.post-image {
+width: 100%; height: min(46vh, 460px); object-fit: cover;
+border-radius: calc(var(--radius-xl) - 6px);
+box-shadow: var(--shadow);
+transition: transform .35s ease;
+}
+.post-image:hover { transform: scale(1.01); }
+
+
+.audio-wrap { margin-top: 1rem; }
+.audio-label { margin: 0 0 0.4rem; color: var(--muted); }
+
+
+.site-footer { margin-top: 2rem; padding: 2rem 0; color: var(--muted); text-align: center; }

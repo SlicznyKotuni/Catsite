@@ -1,0 +1,39 @@
+# Podstawowa konfiguracja witryny
+
+
+# Metadane
+title: "Mój mruczący blog"
+description: "Kotki, mruczenie i dużo ciepła 💛"
+lang: "pl"
+timezone: "Europe/Warsaw"
+
+
+# Ścieżki
+url: "" # ustaw np. https://twojadomena.pl przy publikacji
+baseurl: "" # np. /moj-mruczacy-blog dla GitHub Pages (repo user/gh-pages)
+
+
+# Renderowanie i układ linków do postów
+markdown: kramdown
+theme: null
+permalink: /:categories/:title/
+
+
+# Domyślne wartości dla postów
+# Domyślne wartości dla postów
+defaults:
+- scope:
+path: ""
+type: "posts"
+values:
+layout: post
+permalink: /koty/:title/
+gif: ""
+video: ""
+
+
+# Opcje builda
+exclude:
+- README.md
+sass:
+style: compressed
